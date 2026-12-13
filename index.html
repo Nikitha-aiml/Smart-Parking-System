@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Smart Parking System</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>🚗 Smart Parking System</h1>
+        <p>Find and manage your parking space easily</p>
+    </header>
+
+    <main>
+
+        <section class="dashboard">
+
+            <div class="card">
+                <h3>Total Slots</h3>
+                <p id="totalSlots">10</p>
+            </div>
+
+            <div class="card">
+                <h3>Available Slots</h3>
+                <p id="availableSlots">10</p>
+            </div>
+
+            <div class="card">
+                <h3>Occupied Slots</h3>
+                <p id="occupiedSlots">0</p>
+            </div>
+
+        </section>
+
+        <section class="parking-section">
+
+            <h2>Parking Slot Availability</h2>
+            <p id="statusMessage">Select a parking slot to book or release.</p>
+            <div class="booking-form">
+
+    <label for="vehicleNumber">Vehicle Registration Number:</label>
+
+    <input
+        type="text"
+        id="vehicleNumber"
+        placeholder="Example: TN 37 AB 1234"
+        maxlength="15"
+    >
+
+    <p>Enter your vehicle number before booking a slot.</p>
+
+</div>
+            <div id="parkingContainer" class="parking-container">
+            </div>
+
+        </section>
+<section class="history-section">
+
+    <h2>Parking History</h2>
+
+    <div id="historyContainer">
+    </div>
+
+</section>
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
